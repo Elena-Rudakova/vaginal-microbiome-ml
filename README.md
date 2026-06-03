@@ -91,7 +91,15 @@ Or run notebooks in order inside `notebooks/`.
 Top predictive taxa (SHAP): *Lactobacillus crispatus* (protective), *Gardnerella vaginalis*, *Prevotella bivia*, *Mobiluncus* spp.
 
 ---
+## Results
 
+### Alpha & Beta Diversity
+![Alpha diversity](figures/alpha_diversity.png)
+![PCoA](figures/beta_diversity_pcoa.png)
+
+### Model Performance
+![ROC curves](figures/roc_curves.png)
+![Feature importance](figures/feature_importance.png)
 ## Key concepts covered
 
 - **CLR transformation** — why raw OTU counts can't be used directly in ML
