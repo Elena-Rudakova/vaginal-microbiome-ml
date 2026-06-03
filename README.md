@@ -24,7 +24,7 @@ The pipeline covers:
 ```
 vaginal-microbiome-ml/
 ├── data/
-│   ├── raw/                  # Downloaded OTU tables and metadata (gitignored)
+│   ├── raw/                  # Downloaded OTU tables and metadata 
 │   └── processed/            # Cleaned, normalised feature matrices
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb
