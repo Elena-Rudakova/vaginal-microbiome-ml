@@ -1,0 +1,14 @@
+data/raw/
+data/processed/
+results/models/
+results/figures/
+results/shap_values.csv
+results/cv_summary.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+*.egg-info/
+dist/
+build/
