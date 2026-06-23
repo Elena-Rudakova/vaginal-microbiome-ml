@@ -54,7 +54,7 @@ vaginal-microbiome-ml/
 ### 1. Clone and set up environment
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/vaginal-microbiome-ml.git
+git clone https://github.com/Elena-Rudakova/vaginal-microbiome-ml.git
 cd vaginal-microbiome-ml
 
 python -m venv venv
